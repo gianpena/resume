@@ -212,7 +212,7 @@
 #section("Technical Skills")[
   #pad(top:-4pt)[
     #text[- *Languages*: TypeScript, JavaScript, C++, Python3, Java, Typst, #LaTeX, Bash, Zsh, SQLite, MySQL
-- *Libraries/Frameworks*: Node.js, Express.js, Next.js, React, React Native, Jest
+- *Libraries/Frameworks*: Node.js, Express.js, SvelteKit, Next.js, React Native, Jest
 - *Tools*: Git, Docker, Postman, Insomnia, AWS]
   ]
 ]
